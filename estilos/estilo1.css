@@ -1,0 +1,18 @@
+body{
+   background-color: cyan;
+}
+@media screen and (width<400px){ /* para poder cambiar el tamaño si cumple cambia de tamaño   */
+    body{
+        background-color: chocolate;
+    }
+}
+
+@media screen and (width<300px){ /* para poder cambiar el tamaño si cumple cambia de tamaño   */
+    body{
+        background-color: yellow;
+    }
+
+    @media screen and (width<500px){ /* para poder cambiar el tamaño si cumple cambia de tamaño   */
+        body{
+            background-color: pink;
+        }

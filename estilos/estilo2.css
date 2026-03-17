@@ -1,0 +1,63 @@
+
+
+/* Pantalla ancha (Escritorio) */
+@media screen and (min-width: 300px) { 
+    body {
+        background-color: yellow;
+    }
+    .contenedor {
+        background-color: darkmagenta;
+        display: grid;
+        grid-gap: 5px;
+        padding: 5px;
+        grid-template-columns: 2fr 2fr 1fr;
+        grid-template-rows: 1fr 1fr 5fr 1fr;
+        /* Corregido: Ahora todas las filas tienen 3 columnas */
+        grid-template-areas: 
+            "    titulo titulo titulo    "
+            "     menu1  menu2 menu2  "
+            " contenido  contenido contenido "
+            "ads  ads ads"
+            "footer footer footer";
+    }
+}
+
+/* Pantalla celular */
+@media screen and (max-width: 300px) {
+    body {
+        background-color: pink;
+    }
+    .contenedor { /* Agregado el selector que faltaba */
+        display: grid;
+        grid-gap: 5px;
+        padding: 5px;
+        grid-template-columns: 1fr; /* En celular es mejor una sola columna */
+        grid-template-areas: 
+            "titulo"
+            "menu1"
+            "menu2"
+            "contenido"
+            "ads"
+            "footer";
+    }
+}
+
+.titulo { 
+    background-color: coral;
+     grid-area: titulo;
+     }
+.menu1 {
+     background-color: darkcyan;
+      grid-area: menu1; 
+    }
+.menu2 { background-color: darkgoldenrod;
+      grid-area: menu2; 
+    }
+.contenido { background-color: white; 
+    grid-area: contenido; 
+} /* Agregué esta */
+.ads { background-color: burlywood;
+     grid-area: ads; 
+    }
+.footer { background-color: darkgreen;
+     grid-area: footer; }
